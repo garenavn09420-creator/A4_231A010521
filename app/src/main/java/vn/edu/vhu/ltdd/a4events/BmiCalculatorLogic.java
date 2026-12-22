@@ -1,17 +1,33 @@
 package vn.edu.vhu.ltdd.a4events;
 
+import java.util.List;
+
 /**
- * Lớp tiện ích tách riêng logic thuần (tính toán và phân loại BMI)
+ * Lớp tiện ích tách riêng logic thuần (tính toán, lịch sử và phân loại BMI)
  * giúp mã nguồn rõ ràng và dễ viết unit test mà không phụ thuộc giao diện.
  */
 public final class BmiCalculatorLogic {
 
+    public static final int MAX_HISTORY_SIZE = 5;
     public static final int BMI_UNDER = 0;
     public static final int BMI_NORMAL = 1;
     public static final int BMI_OVER = 2;
     public static final int BMI_OBESE = 3;
 
     private BmiCalculatorLogic() {
+    }
+
+    /**
+     * Thêm một dòng kết quả vào đầu danh sách lịch sử và giữ tối đa {@code gioiHan} phần tử.
+     */
+    public static void themVaoLichSu(List<String> lichSu, String dongKetQua, int gioiHan) {
+        if (lichSu == null || dongKetQua == null || dongKetQua.trim().isEmpty() || gioiHan <= 0) {
+            return;
+        }
+        lichSu.add(0, dongKetQua);
+        while (lichSu.size() > gioiHan) {
+            lichSu.remove(lichSu.size() - 1);
+        }
     }
 
     /**

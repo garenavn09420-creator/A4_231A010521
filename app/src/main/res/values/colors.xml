@@ -3,4 +3,10 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
     <color name="ic_launcher_background">#1B365D</color>
+
+    <!-- NC3: Màu phân loại BMI theo chuẩn WHO khu vực châu Á -->
+    <color name="bmi_under">#1565C0</color>
+    <color name="bmi_normal">#2E7D32</color>
+    <color name="bmi_over">#F57F17</color>
+    <color name="bmi_obese">#C62828</color>
 </resources>

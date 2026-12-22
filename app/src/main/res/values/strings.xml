@@ -26,4 +26,6 @@
     <string name="err_positive">Cân nặng và chiều cao phải lớn hơn 0</string>
     <string name="err_overflow">Kết quả vượt quá giới hạn biểu diễn số</string>
     <string name="bmi_who_note">Ngưỡng phân loại theo khuyến nghị của WHO cho khu vực châu Á</string>
+    <string name="history_title">Lịch sử 5 phép tính gần nhất:</string>
+    <string name="history_empty">Chưa có phép tính nào</string>
 </resources>

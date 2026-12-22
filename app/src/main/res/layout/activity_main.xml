@@ -103,6 +103,24 @@
             android:layout_marginTop="8dp"
             android:text="@string/clear" />
 
+        <!-- NC2: Lịch sử 5 phép tính gần nhất -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:text="@string/history_title"
+            android:textSize="14sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvLichSu"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:lineSpacingExtra="4dp"
+            android:text="@string/history_empty"
+            android:textSize="14sp" />
+
         <!-- ==================== BMI ==================== -->
         <TextView
             android:layout_width="wrap_content"
